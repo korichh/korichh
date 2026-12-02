@@ -1,13 +1,13 @@
 <pre>
 $ whoami
-Koriun Akopian - Node.js Engineer | AI Engineer | DevOps
+Koriun Akopian - Senior Full-Stack Engineer | Node.js, TypeScript, React
 </pre>
 
 <pre>
 $ fastfetch
 --------------------------------------
 OS:        Fedora Linux
-Focus:     Backend systems, Agentic AI pipelines
+Focus:     Backend-focused full-stack, Agentic AI pipelines, Cloud
 Location:  Varna, Bulgaria (UTC+2)
 --------------------------------------
 </pre>
@@ -24,11 +24,12 @@ Email      <a href="mailto:akopyankor@gmail.com">akopyankor@gmail.com</a>
 <pre>
 $ cat skills.txt
 
-Languages     English (Professional Fluency), Russian (Native), Ukrainian (Native)
+Languages     English (B2), Russian (Native), Ukrainian (Native)
 Programming   TypeScript, Node.js, Fastify, Nest.js, Express.js, React.js, Next.js, Python, PHP
-AI / LLM      LangChain, LangGraph, LangSmith, OpenAI LLMs, Gemini LLMs, Document AI, RAG, Agentic, Vector Search
-Databases     PostgreSQL, MySQL, MongoDB, OpenSearch, Prisma
+AI / LLM      LangChain, LangGraph, LangSmith, OpenAI LLMs, Gemini LLMs, Document AI, RAG, Agents, Vector Search
+Databases     PostgreSQL, MySQL, MongoDB, OpenSearch, Prisma, SQL, Database Migrations
+Testing       Vitest, Unit & Integration Testing
 Cloud         AWS (EC2, ECR, RDS, S3, API Gateway), GCP (Compute Engine, Cloud Run, Cloud SQL, Secret Manager, Cloud Build)
-Infra         Terraform, Docker, Nginx, Cloudflare, CI/CD (GitHub Actions)
-Architecture  Git, BullMQ, Redis, Awilix (DI), Zod, WebSocket, SSE, RBAC
+Infra         Terraform, Docker, Nginx, Cloudflare, CI/CD (GitHub Actions, Azure DevOps)
+Architecture  Git, BullMQ, Redis, Awilix (DI), Zod, WebSocket, SSE, RBAC, REST APIs, JWT/SSO, Cloud Observability
 </pre>
